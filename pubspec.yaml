@@ -1,0 +1,272 @@
+name: lergjp
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - images/tutorial.png
+    - images/tutorial2.png
+    - images/tutorial3.png
+    - images/GS1.png
+    - images/GS2.png
+    - images/GS3.png
+    - images/GS4.png
+    - images/GS5.png
+    - images/GS6.png
+    - images/GS7.png
+    - images/tax1.png
+    - images/tax2.png
+    - images/tax3.png
+    - images/tax4.png
+    - images/tax5.png
+    - images/tax6.png
+    - images/state1.png
+    - images/state2.png
+    - images/state3.png
+    - images/state4.png
+    - images/out1.png
+    - images/out2.png
+    - images/out3.png
+    - images/out4.png
+    - images/num1.png
+    - images/num2.png
+    - images/num3.png
+    - images/num4.png
+    - images/num5.png
+    - images/num6.png
+    - images/num7.png
+    - images/num8.png
+    - images/num9.png
+    - images/comm1.png
+    - images/comm2.png
+    - images/comm3.png
+    - images/comm4.png
+    - images/comm5.png
+    - images/var1.png
+    - images/var2.png
+    - images/var3.png
+    - images/var4.png
+    - images/var5.png
+    - images/var6.png
+    - images/var7.png
+    - images/var8.png
+    - images/var9.png
+    - images/var10.png
+    - images/var11.png
+    - images/var12.png
+    - images/var13.png
+    - images/var14.png
+    - images/var15.png
+    - images/var16.png
+    - images/var17.png
+    - images/var18.png
+    - images/var19.png
+    - images/var20.png
+    - images/var21.png
+    - images/var22.png
+    - images/var23.png
+    - images/var24.png
+    - images/var25.png
+    - images/var26.png
+    - images/var27.png
+    - images/var28.png
+    - images/dat1.png
+    - images/dat2.png
+    - images/dat3.png
+    - images/dat4.png
+    - images/bar1.png
+    - images/bar2.png
+    - images/bar3.png
+    - images/bar4.png
+    - images/bar5.png
+    - images/bar6.png
+    - images/bar7.png
+    - images/bar8.png
+    - images/bar9.png
+    - images/cas1.png
+    - images/cas2.png
+    - images/cas3.png
+    - images/cas4.png
+    - images/str1.png
+    - images/str2.png
+    - images/str3.png
+    - images/str4.png
+    - images/str5.png
+    - images/str6.png
+    - images/str5.png
+    - images/str6.png
+    - images/str7.png
+    - images/str8.png
+    - images/str9.png
+    - images/str10.png
+    - images/bool1.png
+    - images/bool2.png
+    - images/bool3.png
+    - images/bool4.png
+    - images/bool5.png
+    - images/bool6.png
+    - images/bool7.png
+    - images/bool8.png
+    - images/bool9.png
+    - images/bool10.png
+    - images/bool11.png
+    - images/op1.png
+    - images/op2.png
+    - images/op3.png
+    - images/op4.png
+    - images/op5.png
+    - images/op6.png
+    - images/op7.png
+    - images/op8.png
+    - images/lst1.png
+    - images/lst2.png
+    - images/lst3.png
+    - images/lst4.png
+    - images/lst5.png
+    - images/lst6.png
+    - images/lst7.png
+    - images/lst8.png
+    - images/tup1.png
+    - images/tup2.png
+    - images/tup3.png
+    - images/tup4.png
+    - images/tup5.png
+    - images/tup6.png
+    - images/tup7.png
+    - images/tup8.png
+    - images/tup9.png
+    - images/tup10.png
+    - images/tup11.png
+    - images/tup12.png
+    - images/tup13.png
+    - images/tup14.png
+    - images/tup15.png
+    - images/tup16.png
+    - images/tup17.png
+    - images/set1.png
+    - images/set2.png
+    - images/set3.png
+    - images/set4.png
+    - images/set5.png
+    - images/set6.png
+    - images/set7.png
+    - images/set8.png
+    - images/set9.png
+    - images/set10.png
+    - images/if1.png
+    - images/if2.png
+    - images/if3.png
+    - images/if4.png
+    - images/if5.png
+    - images/if6.png
+    - images/if7.png
+    - images/if8.png
+    - images/if9.png
+    - images/if10.png
+    - images/if11.png
+    - images/for1.png
+    - images/for2.png
+    - images/for3.png
+    - images/for4.png
+    - images/for5.png
+    - images/for6.png
+    - images/for7.png
+    - images/for8.png
+    - images/for9.png
+    - images/for10.png
+    - images/for11.png
+    - images/for12.png
+    - images/for13.png
+    - images/arr1.png
+    - images/arr2.png
+    - images/arr3.png
+    - images/arr4.png
+    - images/arr5.png
+    - images/arr6.png
+    - images/arr7.png
+    - images/arr8.png
+    - images/arr9.png
+    - images/python.jpg
+    - images/logo1.png
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: 3ds
+      fonts:
+        - asset: fonts/3ds Condensed Bold.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
